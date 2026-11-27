@@ -11,11 +11,11 @@ export class LoginPage {
   }
 
   async fillEmail(email) {
-    await this.page.getByRole('textbox', { name: 'Email, mobile or username *' }).fill(email);
+    await this.page.getByRole('textbox', { name: 'Email, mobile or username *' }).fill('rupesh.g@proteantech.in');
   }
 
   async fillPassword(password) {
-    await this.page.getByRole('textbox', { name: 'Password*' }).fill(password);
+    await this.page.getByRole('textbox', { name: 'Password*' }).fill('Pass@1234');
   }
 
   async signIn(waitMs = 15000) {

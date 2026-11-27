@@ -1,16 +1,15 @@
-.env
-.env.*
-!.env.example
 
+# Playwright
 node_modules/
-test-results/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+/playwright/.env
+/playwright/Screenshots/
+.env
+node_modules/
 playwright-report/
-blob-report/
-playwright/.cache/
-playwright/.auth/
-
-screenshots/
-AllScreenshots*/
+test-results/
 Downloads/
-testdata/*.xlsx
-debug_dob.js

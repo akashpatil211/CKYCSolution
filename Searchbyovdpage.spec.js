@@ -30,8 +30,8 @@ allTestData.forEach((data) => {
         test(`OVD Combination - row ${data.rowNumber}`, async ({ page }) => {
                 const login = new LoginPage(page);
                 await login.goto();
-                await login.fillEmail(process.env.CKYC_EMAIL);
-                await login.fillPassword(process.env.CKYC_PASSWORD);
+                await login.fillEmail(process.env.TEST_EMAIL || "rupesh.g@proteantech.in");
+                await login.fillPassword(process.env.TEST_PASSWORD || "Pass@1234");
                 await login.signIn();
                 const ovdPage = new Searchbyovdpage (page);
                 await ovdPage.LiveSearch.click();

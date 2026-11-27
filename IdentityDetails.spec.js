@@ -44,7 +44,7 @@ allTestData.forEach((data) => {
     const login = new LoginPage(page);
     await login.goto();
     await login.fillEmail(process.env.CKYC_EMAIL);
-    await login.fillPassword(process.env.CKYC_PASSWORD);
+    await login.fillPassword(process.env.CKYC_EMAIL);
     await login.signIn();
     await login.expectCreateRecordVisible();
     await login.clickCreateRecord();
