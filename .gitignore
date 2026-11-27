@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+
+screenshots/
+AllScreenshots*/
+Downloads/
+testdata/*.xlsx
+debug_dob.js

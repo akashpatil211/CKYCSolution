@@ -1,0 +1,19 @@
+{
+  "name": "ckyc-solution",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.6",
+    "exceljs": "^4.4.0",
+    "pdf-parse": "^2.4.5",
+    "pdfjs-dist": "^6.4.299",
+    "sharp": "^0.35.4",
+    "xlsx": "^0.18.5"
+  }
+}
